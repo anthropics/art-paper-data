@@ -11,3 +11,6 @@ This repository is not maintained: it is a static release alongside the paper.
 **`prompts_and_skills/` Research brief and skills.** `research_brief_supplementary_note1.md` Research brief given to the agents (Supplementary Note 1). `campaign_skills/` Skills consulted by the agents during original campaign (n = 15 of the 139 available) and one skill listed in a task plan (`scientific-visualization`). Words in square brackets such as [database], [harness], and [size], names and numbers that were replaced.
 
 **`structure_models_and_inputs/` Structure models and prediction inputs.** AlphaFold2 and Boltz-2 models of ART, NART, and retron RTs and of ART partners, with input alignments and scores.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L1 -->
